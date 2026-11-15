@@ -13,3 +13,9 @@ pillow   # for image processing
 librosa  # for editing, loading of voice related files
 resemblyzer  # for making embeddings  but not working on my python version
 speechbrain  # alternative of above
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.5.1
+torchaudio==2.5.1
+speechbrain==1.0.2
