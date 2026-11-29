@@ -17,4 +17,5 @@ soundfile
 
 torch==2.5.1+cpu
 torchaudio==2.5.1+cpu
+huggingface_hub<1.0   # speechbrain 1.0.2 passes use_auth_token, removed in huggingface_hub 1.0+
 speechbrain==1.0.2
